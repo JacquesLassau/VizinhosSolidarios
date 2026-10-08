@@ -1354,3 +1354,127 @@ path#BRPE, path#BRBA, path#BRMT, path#BRPR, path#BRSC, path#BRRS, path#BRRO {
         max-width: 250px;
     }
 }
+
+/* ==========================================================
+   CSS DO CARROSSEL DE CARDS MULTI-ITEM (O QUE FAZEMOS)
+   ========================================================== */
+
+.card-transformacao-item {
+    background-color: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.card-transformacao-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-transformacao-header {
+    height: 90px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.card-transformacao-header.bg-azul {
+    background: linear-gradient(135deg, var(--azul-institucional) 0%, #002b4d 100%);
+}
+
+.card-transformacao-header.bg-laranja {
+    background: linear-gradient(135deg, var(--laranja-acao) 0%, #e68a0d 100%);
+}
+
+.card-transformacao-header.bg-verde {
+    background: linear-gradient(135deg, var(--verde) 0%, #004d2f 100%);
+}
+
+.card-icon-circle {
+    width: 65px;
+    height: 65px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: var(--azul-institucional);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    position: absolute;
+    bottom: -32px;
+}
+
+.card-transformacao-body {
+    padding: 42px 22px 25px 22px;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-item-title {
+    color: var(--azul-institucional);
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+}
+
+.card-item-text {
+    color: #666666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+/* Badges Internas */
+.bg-light-orange { background-color: rgba(251, 157, 30, 0.15); }
+.text-orange { color: var(--laranja-acao); font-weight: 700; }
+
+.bg-light-blue { background-color: rgba(0, 74, 128, 0.12); }
+.text-blue { color: var(--azul-institucional); font-weight: 700; }
+
+.bg-light-green { background-color: rgba(0, 119, 73, 0.12); }
+.text-green { color: var(--verde); font-weight: 700; }
+
+/* Botoes de Controle do Carrossel */
+.carousel-ctrl-card {
+    width: 45px;
+    height: 45px;
+    background-color: var(--azul-institucional);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.9;
+    transition: 0.3s;
+}
+
+.carousel-ctrl-card:hover {
+    background-color: var(--laranja-acao);
+    opacity: 1;
+}
+
+/* Dots do Carrossel */
+.carousel-dots-card button {
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
+    background-color: var(--azul-institucional) !important;
+    opacity: 0.25;
+    margin: 0 5px !important;
+    border: none !important;
+    transition: 0.3s;
+}
+
+.carousel-dots-card button.active {
+    opacity: 1;
+    background-color: var(--laranja-acao) !important;
+    width: 28px !important;
+    border-radius: 10px !important;
+}
