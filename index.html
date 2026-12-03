@@ -51,208 +51,493 @@
     </nav>
     
 	<section id="inicio" class="p-0">
-		<div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
-			<div class="carousel-inner">
-				<!-- INICIO - SLIDE DE AVISOS -->
-				<div class="carousel-item active slide-pix-banner">
-					<div class="container h-100 d-flex align-items-center justify-content-center py-4 py-lg-0">
-						<div class="row w-100 align-items-center justify-content-center text-center">
-							
-							<!-- TÍTULO PRINCIPAL (TOPO EM TELAS MENORES / COMPARTILHADO) -->
-							<div class="col-12 mb-3 mb-lg-4">
-								<h1 class="pix-title text-white fw-bold">
-									Doe com <span class="pix-handwritten">Pix</span>
-								</h1>
-							</div>
-				
-							<!-- COLUNA DA ESQUERDA: Texto Secundário -->
-							<div class="col-lg-3 col-md-4 text-center text-lg-end mb-4 mb-lg-0 order-2 order-lg-1">
-								<p class="pix-side-text">
-									Rápido<br>
-									fácil e<br>
-									<span class="text-destaque-verde">seguro</span>
-								</p>
-							</div>
-				
-							<!-- COLUNA CENTRAL: Smartphone Mockup com QR Code Original -->
-							<div class="col-lg-4 col-md-4 text-center mb-4 mb-lg-0 order-1 order-lg-2">
-								<div class="phone-mockup shadow-lg">
-									<div class="phone-notch"></div>
-									<div class="phone-screen">
-										
-										<!-- Banco -->
-										<span class="phone-bank-label">BANCO ITAÚ</span>
-										
-										<!-- QR Code Preservado -->
-										<div class="phone-qr-wrapper">
-											<img src="imagens/qrCodePix.jpeg" alt="QR Code PIX para Doação" class="img-fluid qr-code-img">
-										</div>
-				
-										<!-- Chave PIX -->
-										<div class="phone-pix-info">
-											<span class="d-block small fw-bold text-white opacity-75">PIX (CNPJ):</span>
-											<span class="phone-cnpj">39.988.775/0001-52</span>
-										</div>
-				
-										<!-- Botão Interativo Copiar Chave -->
-										<button type="button" class="btn btn-phone-copy" onclick="copyPixCard()">
-											<i class="far fa-copy me-1"></i> Copiar Chave
-										</button>
-				
-									</div>
-								</div>
-							</div>
-				
-							<!-- COLUNA DA DIREITA: Instrução de Escanear -->
-							<div class="col-lg-3 col-md-4 text-center text-lg-start order-3 order-lg-3">
-								<p class="pix-side-text">
-									Basta escanear<br>
-									o QR Code ou<br>
-									<span class="text-destaque-verde cursor-pointer" onclick="copyPixCard()">copiar a chave</span>
-								</p>
-							</div>
-				
-						</div>
-					</div>
-				</div>
-				<!-- FIM - BANNER DOE COM PIX -->
-				
-				<div class="carousel-item slide-cazetv">
-					<div class="container h-100 d-flex align-items-center">
-						<div class="row w-100 mt-2">
-							
-							<div class="col-lg-8 text-white text-center text-lg-start z-index-2">
-								<span class="badge mb-3 fs-6 px-3 py-2 rounded-pill pulse-urgencia" style="background-color: var(--laranja-acao);">
-									<i class="fas fa-handshake me-1"></i> PARCERIA HUMANITÁRIA
-								</span>
-								
-								<h1 class="hero-title text-white fw-bold mb-3" style="font-size: 3rem; line-height: 1.1; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-									UM GOLAÇO DE SOLIDARIEDADE
-								</h1>
-								
-								<!-- Resumo solicitado -->
-								<p class="fs-5 mb-4 fw-medium text-white" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8); max-width: 750px;">
-									Juntos, entregamos <strong>1.300 cestas básicas</strong> às famílias de Baldo Rio (Goiana/PE) afetadas pelas chuvas. E para celebrar 40 milhões de inscritos, <strong>40 toneladas de alimentos</strong> estão a caminho de Recife, Salvador e Fortaleza!
-								</p>
-								
-								<!-- Botão que abre o modal -->
-								<button type="button" class="btn btn-warning btn-lg fw-bold rounded-pill shadow-lg px-4 py-3" data-bs-toggle="modal" data-bs-target="#modalVideoCaze">
-									<i class="fas fa-play-circle fs-4 me-2 align-middle"></i> Assista ao Impacto
-								</button>
-							</div>
-							
-						</div>
-					</div>
-				</div>
-				<div class="carousel-item slide-goiana">
-					<div class="container h-100 d-flex align-items-center">
-						<div class="row w-100 mt-2">							
-							<div class="col-lg-7 text-white text-center text-lg-start z-index-2">
-								<span class="badge mb-3 fs-6 px-3 py-2 rounded-pill pulse-urgencia" style="background-color: var(--laranja-acao, #ff6b00);">
-									<i class="fas fa-bell me-1"></i> URGENTE
-								</span>
-								
-								<h1 class="hero-title text-white fw-bold mb-2" style="font-size: 3.5rem; line-height: 1.1; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-									GOIANA<br>PRECISA DE NÓS
-								</h1>
-								
-								<p class="fs-4 mb-4 fw-bold" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">
-									CADA DOAÇÃO AJUDA UMA FAMÍLIA A RECOMEÇAR.
-								</p>
-								
-								<div class="row mb-4 text-start justify-content-center justify-content-lg-start">
-									<div class="col-auto bg-dark bg-opacity-50 p-3 rounded-3 border-start border-4" style="border-color: var(--laranja-acao, #ff6b00) !important;">
-										<h6 class="fw-bold mb-2 text-warning text-uppercase">O que doar:</h6>
-										<ul class="list-unstyled p-0 m-0 fs-6 fw-semibold">
-											<li class="mb-1"><i class="fas fa-check-circle text-warning me-2"></i>Material de limpeza</li>
-											<li class="mb-1"><i class="fas fa-check-circle text-warning me-2"></i>Roupa e cobertor</li>
-											<li class="mb-1"><i class="fas fa-check-circle text-warning me-2"></i>Água potável</li>
-											<li><i class="fas fa-check-circle text-warning me-2"></i>Alimentos não perecíveis</li>
-										</ul>
-									</div>
-								</div>
-				
-								<div class="pix-box d-inline-block shadow-lg mb-3 p-3 rounded-3" style="background-color: #fff; color: #004d2f;">
-									<span class="d-block fs-6 fw-bold text-uppercase mb-1" style="color: var(--laranja-acao, #ff6b00);">
-										Chave PIX (CNPJ):
-									</span>
-									<span class="fs-2 fw-black d-block lh-1">39.988.775/0001-52</span>
-								</div>
-				
-								<p class="fs-6 mt-3 fw-medium bg-dark bg-opacity-75 d-inline-block px-3 py-2 rounded-2">
-									<i class="fas fa-map-marker-alt text-warning me-2"></i>
-									<strong>PONTO DE COLETA:</strong> Rua Pereira da Costa, 211 - Recife/PE.
-								</p>
-							</div>
-							
-						</div>
-					</div>
-				</div>
-				<div class="carousel-item slide-comercial">
-					<div class="container h-100 d-flex align-items-center">
-						<div class="row w-100 align-items-center g-4 mt-2">
-							
-							<!-- Coluna da Esquerda: Textos e Botão -->
-							<div class="col-lg-6 text-center text-lg-start">
-								<span class="badge bg-warning text-dark mb-3 fs-6 px-3 py-2 rounded-pill">Edição Especial</span>
-								<h1 class="hero-title text-white fw-bold" style="transform: none; text-shadow: none;">
-									Vamo q Vamo!<br>Vista a camisa da solidariedade
-								</h1>
-								<p class="text-white mt-3 mb-4 fs-5" style="opacity: 0.9; max-width: 500px; margin: 0 auto; margin-left: lg-0;">
-									Adquira nossas camisas exclusivas do Brasil e marque um golaço contra a fome. 
-									Todo o lucro é revertido para as ações sociais do Instituto Vizinhos Solidários. 
-								</p>
-								<a href="https://api.whatsapp.com/send?phone=558193270018" target="_blank" class="btn btn-success btn-lg fw-bold rounded-pill shadow-lg px-4 py-3">
-									<i class="fab fa-whatsapp fs-4 me-2 align-middle"></i> Quero Comprar no WhatsApp
-								</a>
-							</div>
-				
-							<!-- Coluna da Direita: As 3 Camisas -->
-							<div class="col-lg-6 mt-5 mt-lg-0">
-								<div class="d-flex justify-content-center align-items-center gap-2 gap-md-3 wrapper-camisas">
-									<img src="imagens/avisos/camisaAzulCopa.jpeg" class="img-fluid rounded-4 shadow-lg camisa-img" alt="Camisa Azul Vamo q Vamo">
-									
-									<!-- Camisa amarela em destaque no meio -->
-									<img src="imagens/avisos/CamisaAmarelaCopa.jpeg" class="img-fluid rounded-4 shadow-lg camisa-img destaque" alt="Camisa Amarela Vamo q Vamo">
-									
-									<img src="imagens/avisos/camisaVerdeCopa.jpeg" class="img-fluid rounded-4 shadow-lg camisa-img" alt="Camisa Verde Vamo q Vamo">
-								</div>
-							</div>
-				
-						</div>
-					</div>
-				</div>				
-				<!-- FIM - SLIDE DE AVISOS -->
-				<div class="carousel-item">
-					<img src="imagens/slide1.png" class="hero-img" alt="Crianças">
-					<div class="carousel-caption">
-						<div class="container">
-							<h1 class="hero-title">Nutrindo sonhos no Brasil</h1>
-							<p class="hero-text">Entregamos dignidade e esperança para centenas de famílias. Amor em forma de alimento.</p>
-							<a href="#doar" class="btn-laranja btn-lg">Quero Apoiar</a>
-						</div>
-					</div>
-				</div>					
-				<div class="carousel-item">
-					<img src="imagens/slide2.png" class="hero-img" alt="Marmitas">
-					<div class="carousel-caption">
-						<div class="container">
-							<h1 class="hero-title">Nutrindo sonhos no Brasil</h1>
-							<p class="hero-text">Entregamos dignidade e esperança para centenas de famílias. Amor em forma de alimento.</p>
-							<a href="#doar" class="btn-laranja btn-lg">Quero Apoiar</a>
-						</div>
-					</div>
-				</div>	
+		<!-- ============================================================
+		     INICIO - HERO PANORAMA (imagem unica que desliza em 3 partes)
+		     Imagem: imagens/abertura-hd.jpg (3200x1066)  |  CSS: bloco "HERO PANORAMA" no style.css
+		     ============================================================ -->
+		<div id="heroPanorama" class="hp carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="7000" data-bs-pause="hover" data-bs-touch="true" aria-roledescription="carrossel" aria-label="Destaques do Instituto Vizinhos Solidários">
+
+			<!-- Foto única: a câmera "caminha" por 3 cenas (translate controlado pelo JS no final da página) -->
+			<div class="hp-pan">
+				<img src="imagens/abertura-hd.jpg" width="3200" height="1066" class="hp-pan-img" id="hpPanImg" fetchpriority="high" alt="Voluntários e moradores: oficina de crochê, entrega de cesta básica, entregador com marmita e oficina de pintura">
 			</div>
-			<button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+
+			<div class="carousel-inner hp-inner">
+
+				<!-- PARTE 1 (esquerda) -->
+				<div class="carousel-item active">
+					<div class="container hp-container">
+						<div class="hp-card">
+							<span class="hp-kicker"><i class="fas fa-heart me-1"></i> Instituto Vizinhos Solidários</span>
+							<h1 class="hp-title">Nutrindo sonhos no Brasil</h1>
+							<p class="hp-text">Entregamos dignidade e esperança para centenas de famílias. Amor em forma de alimento.</p>
+							<div class="hp-actions">
+								<button type="button" class="btn-laranja hp-btn" onclick="copyPixCard()"><i class="far fa-copy me-1"></i> Doar com Pix</button>
+								<a href="https://api.whatsapp.com/send?phone=558193270018" target="_blank" rel="noopener" class="btn btn-success fw-bold rounded-pill hp-btn"><i class="fab fa-whatsapp me-1"></i> Fale no WhatsApp</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- PARTE 2 (centro) -->
+				<div class="carousel-item">
+					<div class="container hp-container">
+						<div class="hp-card">
+							<span class="hp-kicker"><i class="fas fa-utensils me-1"></i> Comida na mesa</span>
+							<h1 class="hp-title">Cestas e marmitas que levam cuidado</h1>
+							<p class="hp-text">Cada refeição entregue é um gesto de carinho e respeito com quem mais precisa. Com a sua ajuda, ela chega mais longe.</p>
+							<div class="hp-actions">
+								<button type="button" class="btn-laranja hp-btn" onclick="copyPixCard()"><i class="far fa-copy me-1"></i> Doar com Pix</button>
+								<a href="https://api.whatsapp.com/send?phone=558193270018" target="_blank" rel="noopener" class="btn btn-success fw-bold rounded-pill hp-btn"><i class="fab fa-whatsapp me-1"></i> Fale no WhatsApp</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- PARTE 3 (direita) -->
+				<div class="carousel-item">
+					<div class="container hp-container">
+						<div class="hp-card">
+							<span class="hp-kicker"><i class="fas fa-hands-helping me-1"></i> Juntos somos mais</span>
+							<h1 class="hp-title">Solidariedade que fortalece a comunidade</h1>
+							<p class="hp-text">Oficinas, convivência e acolhimento: ser vizinho é cuidar uns dos outros. Venha fazer parte.</p>
+							<div class="hp-actions">
+								<button type="button" class="btn-laranja hp-btn" onclick="copyPixCard()"><i class="far fa-copy me-1"></i> Doar com Pix</button>
+								<a href="https://api.whatsapp.com/send?phone=558193270018&amp;text=Ol%C3%A1!%20Quero%20ser%20volunt%C3%A1rio." target="_blank" rel="noopener" class="btn btn-success fw-bold rounded-pill hp-btn"><i class="fab fa-whatsapp me-1"></i> Quero ser voluntário</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<div class="carousel-indicators hp-dots">
+				<button type="button" data-bs-target="#heroPanorama" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Parte 1"></button>
+				<button type="button" data-bs-target="#heroPanorama" data-bs-slide-to="1" aria-label="Parte 2"></button>
+				<button type="button" data-bs-target="#heroPanorama" data-bs-slide-to="2" aria-label="Parte 3"></button>
+			</div>
+
+			<button class="carousel-control-prev hp-ctrl" type="button" data-bs-target="#heroPanorama" data-bs-slide="prev">
 				<span class="carousel-control-prev-icon" aria-hidden="true"></span>
 				<span class="visually-hidden">Anterior</span>
 			</button>
-			<button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+			<button class="carousel-control-next hp-ctrl" type="button" data-bs-target="#heroPanorama" data-bs-slide="next">
 				<span class="carousel-control-next-icon" aria-hidden="true"></span>
 				<span class="visually-hidden">Próximo</span>
 			</button>
 		</div>
+		<!-- FIM - HERO PANORAMA -->
+
+		<!-- ============================================================
+		     CARROSSEL ANTIGO (6 slides) - DESATIVADO, mantido para consulta/reversão.
+		     Para voltar: apague o bloco HERO PANORAMA acima e remova o comentario aqui.
+		     (Comentarios internos foram trocados por [[ ... ]] para o HTML nao quebrar.)
+		     ============================================================
+		<div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+			<div class="carousel-inner">
+
+				[[ INICIO - SLIDE DE AVISOS ]]
+
+				<div class="carousel-item active slide-pix-banner">
+
+					<div class="container h-100 d-flex align-items-center justify-content-center py-4 py-lg-0">
+
+						<div class="row w-100 align-items-center justify-content-center text-center">
+
+							
+
+							[[ TÍTULO PRINCIPAL (TOPO EM TELAS MENORES / COMPARTILHADO) ]]
+
+							<div class="col-12 mb-3 mb-lg-4">
+
+								<h1 class="pix-title text-white fw-bold">
+
+									Doe com <span class="pix-handwritten">Pix</span>
+
+								</h1>
+
+							</div>
+
+				
+
+							[[ COLUNA DA ESQUERDA: Texto Secundário ]]
+
+							<div class="col-lg-3 col-md-4 text-center text-lg-end mb-4 mb-lg-0 order-2 order-lg-1">
+
+								<p class="pix-side-text">
+
+									Rápido<br>
+
+									fácil e<br>
+
+									<span class="text-destaque-verde">seguro</span>
+
+								</p>
+
+							</div>
+
+				
+
+							[[ COLUNA CENTRAL: Smartphone Mockup com QR Code Original ]]
+
+							<div class="col-lg-4 col-md-4 text-center mb-4 mb-lg-0 order-1 order-lg-2">
+
+								<div class="phone-mockup shadow-lg">
+
+									<div class="phone-notch"></div>
+
+									<div class="phone-screen">
+
+										
+
+										[[ Banco ]]
+
+										<span class="phone-bank-label">BANCO ITAÚ</span>
+
+										
+
+										[[ QR Code Preservado ]]
+
+										<div class="phone-qr-wrapper">
+
+											<img src="imagens/qrCodePix.jpeg" alt="QR Code PIX para Doação" class="img-fluid qr-code-img">
+
+										</div>
+
+				
+
+										[[ Chave PIX ]]
+
+										<div class="phone-pix-info">
+
+											<span class="d-block small fw-bold text-white opacity-75">PIX (CNPJ):</span>
+
+											<span class="phone-cnpj">39.988.775/0001-52</span>
+
+										</div>
+
+				
+
+										[[ Botão Interativo Copiar Chave ]]
+
+										<button type="button" class="btn btn-phone-copy" onclick="copyPixCard()">
+
+											<i class="far fa-copy me-1"></i> Copiar Chave
+
+										</button>
+
+				
+
+									</div>
+
+								</div>
+
+							</div>
+
+				
+
+							[[ COLUNA DA DIREITA: Instrução de Escanear ]]
+
+							<div class="col-lg-3 col-md-4 text-center text-lg-start order-3 order-lg-3">
+
+								<p class="pix-side-text">
+
+									Basta escanear<br>
+
+									o QR Code ou<br>
+
+									<span class="text-destaque-verde cursor-pointer" onclick="copyPixCard()">copiar a chave</span>
+
+								</p>
+
+							</div>
+
+				
+
+						</div>
+
+					</div>
+
+				</div>
+
+				[[ FIM - BANNER DOE COM PIX ]]
+
+				
+
+				<div class="carousel-item slide-cazetv">
+
+					<div class="container h-100 d-flex align-items-center">
+
+						<div class="row w-100 mt-2">
+
+							
+
+							<div class="col-lg-8 text-white text-center text-lg-start z-index-2">
+
+								<span class="badge mb-3 fs-6 px-3 py-2 rounded-pill pulse-urgencia" style="background-color: var(--laranja-acao);">
+
+									<i class="fas fa-handshake me-1"></i> PARCERIA HUMANITÁRIA
+
+								</span>
+
+								
+
+								<h1 class="hero-title text-white fw-bold mb-3" style="font-size: 3rem; line-height: 1.1; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
+
+									UM GOLAÇO DE SOLIDARIEDADE
+
+								</h1>
+
+								
+
+								[[ Resumo solicitado ]]
+
+								<p class="fs-5 mb-4 fw-medium text-white" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8); max-width: 750px;">
+
+									Juntos, entregamos <strong>1.300 cestas básicas</strong> às famílias de Baldo Rio (Goiana/PE) afetadas pelas chuvas. E para celebrar 40 milhões de inscritos, <strong>40 toneladas de alimentos</strong> estão a caminho de Recife, Salvador e Fortaleza!
+
+								</p>
+
+								
+
+								[[ Botão que abre o modal ]]
+
+								<button type="button" class="btn btn-warning btn-lg fw-bold rounded-pill shadow-lg px-4 py-3" data-bs-toggle="modal" data-bs-target="#modalVideoCaze">
+
+									<i class="fas fa-play-circle fs-4 me-2 align-middle"></i> Assista ao Impacto
+
+								</button>
+
+							</div>
+
+							
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<div class="carousel-item slide-goiana">
+
+					<div class="container h-100 d-flex align-items-center">
+
+						<div class="row w-100 mt-2">							
+
+							<div class="col-lg-7 text-white text-center text-lg-start z-index-2">
+
+								<span class="badge mb-3 fs-6 px-3 py-2 rounded-pill pulse-urgencia" style="background-color: var(--laranja-acao, #ff6b00);">
+
+									<i class="fas fa-bell me-1"></i> URGENTE
+
+								</span>
+
+								
+
+								<h1 class="hero-title text-white fw-bold mb-2" style="font-size: 3.5rem; line-height: 1.1; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
+
+									GOIANA<br>PRECISA DE NÓS
+
+								</h1>
+
+								
+
+								<p class="fs-4 mb-4 fw-bold" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">
+
+									CADA DOAÇÃO AJUDA UMA FAMÍLIA A RECOMEÇAR.
+
+								</p>
+
+								
+
+								<div class="row mb-4 text-start justify-content-center justify-content-lg-start">
+
+									<div class="col-auto bg-dark bg-opacity-50 p-3 rounded-3 border-start border-4" style="border-color: var(--laranja-acao, #ff6b00) !important;">
+
+										<h6 class="fw-bold mb-2 text-warning text-uppercase">O que doar:</h6>
+
+										<ul class="list-unstyled p-0 m-0 fs-6 fw-semibold">
+
+											<li class="mb-1"><i class="fas fa-check-circle text-warning me-2"></i>Material de limpeza</li>
+
+											<li class="mb-1"><i class="fas fa-check-circle text-warning me-2"></i>Roupa e cobertor</li>
+
+											<li class="mb-1"><i class="fas fa-check-circle text-warning me-2"></i>Água potável</li>
+
+											<li><i class="fas fa-check-circle text-warning me-2"></i>Alimentos não perecíveis</li>
+
+										</ul>
+
+									</div>
+
+								</div>
+
+				
+
+								<div class="pix-box d-inline-block shadow-lg mb-3 p-3 rounded-3" style="background-color: #fff; color: #004d2f;">
+
+									<span class="d-block fs-6 fw-bold text-uppercase mb-1" style="color: var(--laranja-acao, #ff6b00);">
+
+										Chave PIX (CNPJ):
+
+									</span>
+
+									<span class="fs-2 fw-black d-block lh-1">39.988.775/0001-52</span>
+
+								</div>
+
+				
+
+								<p class="fs-6 mt-3 fw-medium bg-dark bg-opacity-75 d-inline-block px-3 py-2 rounded-2">
+
+									<i class="fas fa-map-marker-alt text-warning me-2"></i>
+
+									<strong>PONTO DE COLETA:</strong> Rua Pereira da Costa, 211 - Recife/PE.
+
+								</p>
+
+							</div>
+
+							
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<div class="carousel-item slide-comercial">
+
+					<div class="container h-100 d-flex align-items-center">
+
+						<div class="row w-100 align-items-center g-4 mt-2">
+
+							
+
+							[[ Coluna da Esquerda: Textos e Botão ]]
+
+							<div class="col-lg-6 text-center text-lg-start">
+
+								<span class="badge bg-warning text-dark mb-3 fs-6 px-3 py-2 rounded-pill">Edição Especial</span>
+
+								<h1 class="hero-title text-white fw-bold" style="transform: none; text-shadow: none;">
+
+									Vamo q Vamo!<br>Vista a camisa da solidariedade
+
+								</h1>
+
+								<p class="text-white mt-3 mb-4 fs-5" style="opacity: 0.9; max-width: 500px; margin: 0 auto; margin-left: lg-0;">
+
+									Adquira nossas camisas exclusivas do Brasil e marque um golaço contra a fome. 
+
+									Todo o lucro é revertido para as ações sociais do Instituto Vizinhos Solidários. 
+
+								</p>
+
+								<a href="https://api.whatsapp.com/send?phone=558193270018" target="_blank" class="btn btn-success btn-lg fw-bold rounded-pill shadow-lg px-4 py-3">
+
+									<i class="fab fa-whatsapp fs-4 me-2 align-middle"></i> Quero Comprar no WhatsApp
+
+								</a>
+
+							</div>
+
+				
+
+							[[ Coluna da Direita: As 3 Camisas ]]
+
+							<div class="col-lg-6 mt-5 mt-lg-0">
+
+								<div class="d-flex justify-content-center align-items-center gap-2 gap-md-3 wrapper-camisas">
+
+									<img src="imagens/avisos/camisaAzulCopa.jpeg" class="img-fluid rounded-4 shadow-lg camisa-img" alt="Camisa Azul Vamo q Vamo">
+
+									
+
+									[[ Camisa amarela em destaque no meio ]]
+
+									<img src="imagens/avisos/CamisaAmarelaCopa.jpeg" class="img-fluid rounded-4 shadow-lg camisa-img destaque" alt="Camisa Amarela Vamo q Vamo">
+
+									
+
+									<img src="imagens/avisos/camisaVerdeCopa.jpeg" class="img-fluid rounded-4 shadow-lg camisa-img" alt="Camisa Verde Vamo q Vamo">
+
+								</div>
+
+							</div>
+
+				
+
+						</div>
+
+					</div>
+
+				</div>				
+
+				[[ FIM - SLIDE DE AVISOS ]]
+
+				<div class="carousel-item">
+
+					<img src="imagens/slide1.png" class="hero-img" alt="Crianças">
+
+					<div class="carousel-caption">
+
+						<div class="container">
+
+							<h1 class="hero-title">Nutrindo sonhos no Brasil</h1>
+
+							<p class="hero-text">Entregamos dignidade e esperança para centenas de famílias. Amor em forma de alimento.</p>
+
+							<a href="#doar" class="btn-laranja btn-lg">Quero Apoiar</a>
+
+						</div>
+
+					</div>
+
+				</div>					
+
+				<div class="carousel-item">
+
+					<img src="imagens/slide2.png" class="hero-img" alt="Marmitas">
+
+					<div class="carousel-caption">
+
+						<div class="container">
+
+							<h1 class="hero-title">Nutrindo sonhos no Brasil</h1>
+
+							<p class="hero-text">Entregamos dignidade e esperança para centenas de famílias. Amor em forma de alimento.</p>
+
+							<a href="#doar" class="btn-laranja btn-lg">Quero Apoiar</a>
+
+						</div>
+
+					</div>
+
+				</div>	
+
+			</div>
+
+			<button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+
+				<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+
+				<span class="visually-hidden">Anterior</span>
+
+			</button>
+
+			<button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+
+				<span class="carousel-control-next-icon" aria-hidden="true"></span>
+
+				<span class="visually-hidden">Próximo</span>
+
+			</button>
+
+		</div>
+		     FIM DO CARROSSEL ANTIGO
+		============================================================ -->
 	</section>
 
     <section class="bg-impacto">
@@ -1225,6 +1510,55 @@
 			navigator.clipboard.writeText('00020126360014br.gov.bcb.pix0114399887750001525204000053039865802BR5925INSTITUTO VIZINHOS SOLIDA6014RIO DE JANEIRO622905251095D3066E2C472899295ECA66304DCED');
 			alert("Chave PIX copiada com sucesso!");
 		}
+		
+		// HERO PANORAMA: a mesma foto, ampliada, "caminha" por 3 cenas (esquerda -> direita)
+		(function () {
+			var hero = document.getElementById('heroPanorama');
+			var img  = document.getElementById('hpPanImg');
+			if (!hero || !img) { return; }
+			var pan = img.parentNode;
+			var PROPORCAO = 3200 / 1066;       // largura / altura da foto
+			// Centro de cada cena, como fração da largura da foto (0 = borda esquerda, 1 = direita):
+			var centros = [0.24, 0.57, 0.86];  // 1) senhoras  2) rapaz + marmita  3) oficina de pintura
+			// Altura do enquadramento em cada cena (0 = topo da foto, 1 = base). So tem efeito no desktop:
+			var ancoraY = [0.00, 0.15, 0.00];
+			var FRACAO_MAX = 0.58;             // preferencia: a tela mostra no maximo 58% da largura da foto
+			var VISIVEL_MIN = 0.75;            // mas nunca corta mais que 25% da altura (preserva as cabecas)
+			var atual = 0;
+
+			function aplicar(i, animar) {
+				var W = pan.clientWidth, H = pan.clientHeight;
+				var visivelV = window.innerWidth >= 992 ? 0.85 : 1;  // % da altura da foto visivel na tela
+				var desejada = Math.max((H / visivelV) * PROPORCAO, W / FRACAO_MAX);
+				var limite = (H / VISIVEL_MIN) * PROPORCAO;           // ampliacao maxima (nao corta as cabecas)
+				var imgW = Math.max(Math.min(desejada, limite), W);   // e nunca menor que a largura da tela
+				var imgH = imgW / PROPORCAO;
+				var f = W / imgW;                                     // fatia da foto visivel na tela
+				var inicio = Math.min(Math.max(centros[i] - f / 2, 0), 1 - f);
+				var tx = -inicio * imgW;
+				var ty = -ancoraY[i] * Math.max(imgH - H, 0);
+				if (!animar) { img.style.transition = 'none'; }
+				img.style.width = imgW + 'px';
+				img.style.height = imgH + 'px';
+				img.style.transform = 'translate3d(' + tx + 'px,' + ty + 'px,0)';
+				if (!animar) { img.offsetWidth; img.style.transition = ''; }
+			}
+
+			aplicar(0, false);
+			hero.addEventListener('slide.bs.carousel', function (e) {
+				atual = e.to;
+				hero.classList.add('hp-moving');      // esconde o texto enquanto a foto anda
+				aplicar(atual, true);
+			});
+			hero.addEventListener('slid.bs.carousel', function () {
+				hero.classList.remove('hp-moving');   // texto novo aparece depois que a foto para
+			});
+			var t;
+			window.addEventListener('resize', function () {
+				clearTimeout(t);
+				t = setTimeout(function () { aplicar(atual, false); }, 120);
+			});
+		})();
 		
 		function CallAsaas(pIdDonation) { 
 			window.open('https://www.asaas.com/c/' + pIdDonation, '_blank'); 

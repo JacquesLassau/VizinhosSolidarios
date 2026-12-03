@@ -1478,3 +1478,111 @@ path#BRPE, path#BRBA, path#BRMT, path#BRPR, path#BRSC, path#BRRS, path#BRRO {
     width: 28px !important;
     border-radius: 10px !important;
 }
+
+/* ==========================================================
+   HERO PANORAMA - foto unica que desliza em 3 partes
+   (substitui o antigo #heroSlider; classes com prefixo .hp-)
+   Ajuste a altura no desktop em --hp-altura.
+   ========================================================== */
+.hp {
+    --hp-altura: clamp(520px, calc(100vh - 106px), 1100px);
+    position: relative;
+    background-color: var(--azul-institucional);
+    overflow: hidden;
+}
+
+.hp-pan { position: relative; height: clamp(240px, 62vw, 340px); }
+
+.hp-pan { overflow: hidden; }
+
+/* a foto e maior que a tela; o JS define largura/altura e desloca com translate */
+.hp-pan-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: none;
+    will-change: transform;
+    transition: transform 1.5s cubic-bezier(.65, 0, .35, 1);
+}
+
+.hp-inner { background-color: var(--azul-institucional); padding-bottom: 46px; }
+.hp .carousel-item { transition: opacity .6s ease-in-out; }
+
+/* texto: some assim que a foto comeca a andar e volta so depois que ela para */
+.hp-card { transition: opacity .5s ease .7s; }
+.hp.hp-moving .hp-card { opacity: 0; transition: opacity .25s ease 0s; }
+
+.hp-container { padding-top: 22px; }
+.hp-card { text-align: center; color: var(--branco); }
+
+.hp-kicker {
+    display: inline-block;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--laranja-acao);
+    margin-bottom: 8px;
+}
+
+.hp-title {
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1.15;
+    margin-bottom: 10px;
+    color: var(--branco);
+}
+
+.hp-text { font-size: .98rem; line-height: 1.5; margin-bottom: 18px; opacity: .95; }
+
+.hp-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.hp-btn { padding: 11px 26px; font-size: .95rem; }
+
+/* indicadores */
+.hp-dots { margin-bottom: 14px; z-index: 5; }
+.hp-dots button {
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50% !important;
+    border: 0 !important;
+    background-color: #fff !important;
+    opacity: .55;
+    margin: 0 5px !important;
+    box-shadow: 0 1px 4px rgba(0,0,0,.4);
+}
+.hp-dots button.active { opacity: 1; background-color: var(--laranja-acao) !important; width: 28px !important; border-radius: 10px !important; }
+
+/* setas: so no desktop */
+.hp-ctrl { display: none; z-index: 5; }
+
+/* ---------- DESKTOP: foto ocupa tudo, texto em cartao sobre ela ---------- */
+@media (min-width: 992px) {
+    .hp { height: var(--hp-altura); }
+    .hp-pan { position: absolute; inset: 0; height: 100%; }
+    .hp-inner { position: relative; height: 100%; background: transparent; padding-bottom: 0; z-index: 2; }
+    .hp .carousel-item { height: 100%; }
+    .hp-container { height: 100%; display: flex; align-items: flex-end; padding-top: 0; padding-bottom: 64px; }
+
+    .hp-card {
+        text-align: left;
+        max-width: 500px;
+        padding: 28px 30px;
+        border-radius: 20px;
+        background: rgba(0, 74, 128, .88);
+        -webkit-backdrop-filter: blur(6px);
+        backdrop-filter: blur(6px);
+        box-shadow: 0 15px 35px rgba(0,0,0,.3);
+    }
+    .hp-title { font-size: 2.2rem; }
+    .hp-text { font-size: 1.05rem; }
+    .hp-actions { justify-content: flex-start; }
+    .hp-dots { margin-bottom: 18px; }
+    .hp-ctrl { display: flex; top: 22%; bottom: auto; height: 64px; width: 7%; } /* acima do cartao de texto */
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hp-pan-img, .hp .carousel-item, .hp-card { transition: none; }
+}
